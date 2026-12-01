@@ -1,0 +1,80 @@
+.padre {
+  display: grid;
+  gap: 8px;
+  min-height: 100vh;
+  padding: 8px;
+  background-color: #f4f7f5;
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas:
+    "titulos titulos"
+    "menu menu"
+    "contenido redes"
+    "footer footer";
+}
+
+.c1 {
+  grid-area: titulos;
+  background-color: #8b1e24;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+.c2 {
+  grid-area: menu;
+  background-color: #1b4332;
+  color: white;
+  padding: 10px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.c2 a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.c2 a:hover {
+  text-decoration: underline;
+}
+
+.c3 {
+  grid-area: contenido;
+  background-color: #ffffff;
+  color: #1f2933;
+  padding: 20px;
+  border: 1px solid #d9e2ec;
+}
+
+.c4 {
+  grid-area: redes;
+  background-color: #fff8e7;
+  color: #1f2933;
+  padding: 16px;
+  border: 1px solid #e6dec8;
+}
+
+.c5 {
+  grid-area: footer;
+  background-color: #1b4332;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .padre {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas:
+      "titulos"
+      "menu"
+      "contenido"
+      "redes"
+      "footer";
+  }
+}
